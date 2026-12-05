@@ -1,6 +1,6 @@
 # Hi there 👋
 
-Welcome to my GitHub profile! Here is a directory of my public projects. Each **Deployments** link opens that repository's GitHub deployment history; availability depends on whether deployments have been configured for that repository.
+Welcome to my GitHub profile! Here is a directory of my public projects. Each **Deployments** link opens that repository's GitHub deployment history; availability depends on whether deployments have been configured.
 
 ## Public projects & deployments
 
@@ -10,7 +10,7 @@ Welcome to my GitHub profile! Here is a directory of my public projects. Each **
 | [Smart-Trivia-Eng](https://github.com/pikaschool1957-tech/Smart-Trivia-Eng) | Smart trivia project in English. | [View deployments](https://github.com/pikaschool1957-tech/Smart-Trivia-Eng/deployments) |
 | [Infinite-Alchemy](https://github.com/pikaschool1957-tech/Infinite-Alchemy) | Infinite Alchemy game. | [View deployments](https://github.com/pikaschool1957-tech/Infinite-Alchemy/deployments) |
 | [Browser-SQLite](https://github.com/pikaschool1957-tech/Browser-SQLite) | Browser-based SQLite project. | [View deployments](https://github.com/pikaschool1957-tech/Browser-SQLite/deployments) |
-| [browser-whisper-transcription-no-api](https://github.com/pikaschool1957-tech/browser-whisper-transcription-no-api) | Private, browser-based Whisper transcription that runs locally without a transcription API. | [View deployments](https://github.com/pikaschool1957-tech/browser-whisper-transcription-no-api/deployments) |
+| [browser-whisper-transcription-no-api](https://github.com/pikaschool1957-tech/browser-whisper-transcription-no-api) | Private, browser-based Whisper transcription that runs locally without an API. | [View deployments](https://github.com/pikaschool1957-tech/browser-whisper-transcription-no-api/deployments) |
 | [dual-nmea-map](https://github.com/pikaschool1957-tech/dual-nmea-map) | Dual NMEA map compression. | [View deployments](https://github.com/pikaschool1957-tech/dual-nmea-map/deployments) |
 | [yahoochart](https://github.com/pikaschool1957-tech/yahoochart) | Yahoo stock chart. | [View deployments](https://github.com/pikaschool1957-tech/yahoochart/deployments) |
 | [P2P-Baby-Monitor-](https://github.com/pikaschool1957-tech/P2P-Baby-Monitor-) | Peer-to-peer baby monitor project. | [View deployments](https://github.com/pikaschool1957-tech/P2P-Baby-Monitor-/deployments) |
@@ -23,4 +23,5 @@ Welcome to my GitHub profile! Here is a directory of my public projects. Each **
 | [Trystero-P2P-Torrent-Chat](https://github.com/pikaschool1957-tech/Trystero-P2P-Torrent-Chat) | Peer-to-peer torrent chat using Trystero. | [View deployments](https://github.com/pikaschool1957-tech/Trystero-P2P-Torrent-Chat/deployments) |
 | [dos-snake](https://github.com/pikaschool1957-tech/dos-snake) | DOS Snake game. | [View deployments](https://github.com/pikaschool1957-tech/dos-snake/deployments) |
 | [mjpeg-server](https://github.com/pikaschool1957-tech/mjpeg-server) | MJPEG server project. | [View deployments](https://github.com/pikaschool1957-tech/mjpeg-server/deployments) |
+| [geoexplorer](https://github.com/pikaschool1957-tech/geoexplorer) | GeoExplorer project. | [View deployment](https://pikaschool1957-tech.github.io/geoexplorer/) |
 | [pikaschool1957-tech](https://github.com/pikaschool1957-tech/pikaschool1957-tech) | Dark dashboard for browsing my public projects and deployment links. | [View deployments](https://github.com/pikaschool1957-tech/pikaschool1957-tech/deployments) |

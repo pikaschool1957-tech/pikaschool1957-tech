@@ -6,6 +6,7 @@ Welcome to my GitHub profile! Here is a directory of my public projects. Each **
 
 | Repository | Summary | Deployment |
 |---|---|---|
+| [Checkers](https://github.com/pikaschool1957-tech/Checkers) | Checkers game. | [View deployment](https://pikaschool1957-tech.github.io/Checkers/) |
 | [Block-Buddies](https://github.com/pikaschool1957-tech/Block-Buddies) | Block Buddies project. | [View deployment](https://pikaschool1957-tech.github.io/Block-Buddies/) |
 | [sudoko](https://github.com/pikaschool1957-tech/sudoko) | Sudoku game. | [View deployment](https://pikaschool1957-tech.github.io/sudoko/) |
 | [Smart-Trvivia-Heb](https://github.com/pikaschool1957-tech/Smart-Trvivia-Heb) | Smart trivia project in Hebrew. | [View deployment](https://pikaschool1957-tech.github.io/Smart-Trvivia-Heb/) |

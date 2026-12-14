@@ -28,3 +28,4 @@ Welcome to my GitHub profile! Here is a directory of my public projects. Each **
 | [mjpeg-server](https://github.com/pikaschool1957-tech/mjpeg-server) | MJPEG server project. | [View deployment](https://pikaschool1957-tech.github.io/mjpeg-server/) |
 | [geoexplorer](https://github.com/pikaschool1957-tech/geoexplorer) | GeoExplorer project. | [View deployment](https://pikaschool1957-tech.github.io/geoexplorer/) |
 | [pikaschool1957-tech](https://github.com/pikaschool1957-tech/pikaschool1957-tech) | Dark dashboard for browsing my public projects and deployment links. | [View deployment](https://pikaschool1957-tech.github.io/pikaschool1957-tech/) |
+| [simple-web-llm](https://github.com/pikaschool1957-tech/simple-web-llm) | Browser-based AI chat powered by WebLLM and WebGPU. | [View deployment](https://pikaschool1957-tech.github.io/simple-web-llm/) |

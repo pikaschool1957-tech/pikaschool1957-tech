@@ -9,7 +9,7 @@ Welcome to my GitHub profile! Here is a directory of my public projects. Each **
 | [Checkers](https://github.com/pikaschool1957-tech/Checkers) | Checkers game. | [View deployment](https://pikaschool1957-tech.github.io/Checkers/) |
 | [Block-Buddies](https://github.com/pikaschool1957-tech/Block-Buddies) | Block Buddies project. | [View deployment](https://pikaschool1957-tech.github.io/Block-Buddies/) |
 | [sudoko](https://github.com/pikaschool1957-tech/sudoko) | Sudoku game. | [View deployment](https://pikaschool1957-tech.github.io/sudoko/) |
-| [Smart-Trvivia-Heb](https://github.com/pikaschool1957-tech/Smart-Trvivia-Heb) | Smart trivia project in Hebrew. | [View deployment](https://pikaschool1957-tech.github.io/Smart-Trvivia-Heb/) |
+| [Smart-Trvia-Heb](https://github.com/pikaschool1957-tech/Smart-Trvia-Heb) | Smart trivia project in Hebrew. | [View deployment](https://pikaschool1957-tech.github.io/Smart-Trvia-Heb/) |
 | [Smart-Trivia-Eng](https://github.com/pikaschool1957-tech/Smart-Trivia-Eng) | Smart trivia project in English. | [View deployment](https://pikaschool1957-tech.github.io/Smart-Trivia-Eng/) |
 | [Infinite-Alchemy](https://github.com/pikaschool1957-tech/Infinite-Alchemy) | Infinite Alchemy game. | [View deployment](https://pikaschool1957-tech.github.io/Infinite-Alchemy/) |
 | [Browser-SQLite](https://github.com/pikaschool1957-tech/Browser-SQLite) | Browser-based SQLite project. | [View deployment](https://pikaschool1957-tech.github.io/Browser-SQLite/) |

@@ -15,6 +15,7 @@ Welcome to my GitHub profile! Here is a directory of my public projects. Each **
 | [Browser-SQLite](https://github.com/pikaschool1957-tech/Browser-SQLite) | Browser-based SQLite project. | [View deployment](https://pikaschool1957-tech.github.io/Browser-SQLite/) |
 | [browser-whisper-transcription-no-api](https://github.com/pikaschool1957-tech/browser-whisper-transcription-no-api) | Private, browser-based Whisper transcription that runs locally without an API. | [View deployment](https://pikaschool1957-tech.github.io/browser-whisper-transcription-no-api/) |
 | [dual-nmea-map](https://github.com/pikaschool1957-tech/dual-nmea-map) | Dual NMEA map compression. | [View deployment](https://pikaschool1957-tech.github.io/dual-nmea-map/) |
+| [FlightDebrief](https://github.com/pikaschool1957-tech/FlightDebrief) | Flight Debrief project. | [View deployment](https://pikaschool1957-tech.github.io/FlightDebrief/) |
 | [yahoochart](https://github.com/pikaschool1957-tech/yahoochart) | Yahoo stock chart. | [View deployment](https://pikaschool1957-tech.github.io/yahoochart/) |
 | [P2P-Baby-Monitor-](https://github.com/pikaschool1957-tech/P2P-Baby-Monitor-) | Peer-to-peer baby monitor project. | [View deployment](https://pikaschool1957-tech.github.io/P2P-Baby-Monitor-/) |
 | [multi-camera-streaming-](https://github.com/pikaschool1957-tech/multi-camera-streaming-) | Multi-camera streaming project. | [View deployment](https://pikaschool1957-tech.github.io/multi-camera-streaming-/) |
